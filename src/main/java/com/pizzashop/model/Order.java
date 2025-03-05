@@ -1,6 +1,6 @@
 package com.pizzashop.model;
 
-    public class Order {
+public class Order {
     private static final double TAX_RATE = 0.13; // 13% tax
     private Customer customer;
     private Pizza pizza;

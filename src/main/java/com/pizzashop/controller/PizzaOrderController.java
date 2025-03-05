@@ -41,7 +41,7 @@ public class PizzaOrderController {
                 return;
             }
 
-            // vreate customer
+            // create customer
             Customer customer = new Customer(
                     nameField.getText().trim(),
                     phoneField.getText().trim()
