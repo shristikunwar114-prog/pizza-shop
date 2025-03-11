@@ -116,6 +116,11 @@ public class PizzaOrderController {
             return false;
         }
 
+        if (!phone.matches("\\+?[0-9\\-\\s()]{7,15}")) {
+            showError("Please enter a valid phone number");
+            return false;
+        }
+
         if (quantity.isEmpty()) {
             showError("Please enter quantity");
             return false;
