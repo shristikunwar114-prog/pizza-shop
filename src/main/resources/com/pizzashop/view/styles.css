@@ -84,6 +84,15 @@
     -fx-background-color: #c0392b;
 }
 
+.history-btn {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+.history-btn:hover {
+    -fx-background-color: #2980b9;
+}
+
 .text-area {
     -fx-background-radius: 4;
     -fx-border-radius: 4;

@@ -67,6 +67,7 @@
                 <Insets top="20"/>
             </padding>
             <Button text="Place Order" onAction="#handlePlaceOrder" styleClass="place-order-btn"/>
+            <Button text="View History" onAction="#handleViewHistory" styleClass="history-btn"/>
             <Button text="Clear" onAction="#handleClear" styleClass="clear-btn"/>
         </HBox>
 

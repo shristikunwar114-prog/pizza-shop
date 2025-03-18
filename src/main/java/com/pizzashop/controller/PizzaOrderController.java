@@ -92,6 +92,21 @@ public class PizzaOrderController {
     }
 
     @FXML
+    private void handleViewHistory() {
+        if (orders.isEmpty()) {
+            orderSummaryArea.setText("No orders placed yet.");
+            return;
+        }
+        StringBuilder history = new StringBuilder();
+        history.append("=== Order History (").append(orders.size()).append(" orders) ===\n\n");
+        for (Order order : orders) {
+            history.append(order.generateOrderSummary());
+            history.append("\n" + "-".repeat(30) + "\n");
+        }
+        orderSummaryArea.setText(history.toString());
+    }
+
+    @FXML
     private void handleClear() {
         nameField.clear();
         phoneField.clear();
