@@ -119,7 +119,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Maven build tool
 - Scene Builder for FXML design
 - [Add any other libraries or tools you used]
-
-## Contact
-
-Project Link: [https://github.com/notsujansharma/pizza-shop](https://github.com/notsujansharma/pizza-shop)
