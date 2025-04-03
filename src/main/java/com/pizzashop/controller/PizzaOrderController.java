@@ -3,7 +3,6 @@ package com.pizzashop.controller;
 import com.pizzashop.model.*;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-import javafx.scene.control.TextField;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -145,6 +144,10 @@ public class PizzaOrderController {
             int qty = Integer.parseInt(quantity);
             if (qty <= 0) {
                 showError("Quantity must be greater than 0");
+                return false;
+            }
+            if (qty > 20) {
+                showError("Maximum order quantity is 20");
                 return false;
             }
         } catch (NumberFormatException e) {
