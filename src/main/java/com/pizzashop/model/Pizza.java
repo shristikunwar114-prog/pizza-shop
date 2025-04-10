@@ -48,16 +48,20 @@ public class Pizza {
         return basePrice * quantity;
     }
 
-    // getters and setters
-    public Type getType() {
-        return type;
+    public String getDisplayName() {
+        switch (type) {
+            case CHEESE: return "Cheese Pizza";
+            case VEGETARIAN: return "Vegetarian Pizza";
+            case MEAT_LOVER: return "Meat Lover's Pizza";
+            default: return type.toString();
+        }
     }
 
-    public Size getSize() {
-        return size;
+    public String getSizeLabel() {
+        return size.name().charAt(0) + size.name().substring(1).toLowerCase();
     }
 
-    public int getQuantity() {
-        return quantity;
-    }
+    public Type getType() { return type; }
+    public Size getSize() { return size; }
+    public int getQuantity() { return quantity; }
 }

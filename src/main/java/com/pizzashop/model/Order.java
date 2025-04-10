@@ -44,8 +44,8 @@ public class Order {
         summary.append("Order ID: ").append(orderId).append("\n");
         summary.append("Customer Name: ").append(customer.getName()).append("\n");
         summary.append("Customer Phone: ").append(customer.getPhone()).append("\n");
-        summary.append("Pizza Type: ").append(pizza.getType()).append("\n");
-        summary.append("Pizza Size: ").append(pizza.getSize()).append("\n");
+        summary.append("Pizza Type: ").append(pizza.getDisplayName()).append("\n");
+        summary.append("Pizza Size: ").append(pizza.getSizeLabel()).append("\n");
         summary.append("Quantity: ").append(pizza.getQuantity()).append("\n");
         summary.append(String.format("Subtotal: $%.2f\n", pizza.calculatePrice()));
         if (isEligibleForBulkDiscount()) {
