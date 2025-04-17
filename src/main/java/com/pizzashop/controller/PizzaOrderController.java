@@ -98,10 +98,13 @@ public class PizzaOrderController {
         }
         StringBuilder history = new StringBuilder();
         history.append("=== Order History (").append(orders.size()).append(" orders) ===\n\n");
+        double grandTotal = 0;
         for (Order order : orders) {
             history.append(order.generateOrderSummary());
             history.append("\n" + "-".repeat(30) + "\n");
+            grandTotal += order.calculateTotalWithTax();
         }
+        history.append(String.format("\nGRAND TOTAL: $%.2f", grandTotal));
         orderSummaryArea.setText(history.toString());
     }
 
